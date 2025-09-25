@@ -180,10 +180,8 @@ If given more time, I would implement:
 ## 📧 Contact
 
 **Developer**: Abdullah
-**Email**: [Your Email]
-**LinkedIn**: [Your LinkedIn]
-**Portfolio**: [Your Portfolio]
+**Email**: abdullah.chishti@hotmail.com
+**LinkedIn**: https://www.linkedin.com/in/abdullah-chishti-09b281a4/
+**Portfolio**: N/A
 
 ---
-
-*Built with ❤️ using React, TypeScript, and modern web technologies*
